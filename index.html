@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Whitley Insurance Solutions — Independent insurance brokerage specializing in Medicare Health Plans, Group Health Benefits, Life Insurance, Long Term Care, Disability, and Dental Plans with expert, personalized service.">
+<meta name="keywords" content="insurance agency, Medicare health plans, life insurance, group health benefits, long term care insurance, disability insurance, dental plans, insurance broker, independent insurance agent, Whitley Insurance">
+<title>Whitley Insurance Solutions | Insurance Made Simple. Protection You Can Trust.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+/* ===================== RESET & ROOT ===================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0d2137;
+  --navy-mid:#163352;
+  --blue:#1a56db;
+  --blue-light:#2563eb;
+  --sky:#38bdf8;
+  --teal:#0d9488;
+  --teal-light:#14b8a6;
+  --gold:#f59e0b;
+  --gold-light:#fbbf24;
+  --white:#ffffff;
+  --off-white:#f8fafc;
+  --surface:#f1f5f9;
+  --border:#e2e8f0;
+  --text:#0f172a;
+  --muted:#64748b;
+  --light:#94a3b8;
+  --radius-xs:6px;
+  --radius-sm:10px;
+  --radius:16px;
+  --radius-lg:24px;
+  --radius-xl:32px;
+  --shadow-xs:0 1px 3px rgba(0,0,0,.08);
+  --shadow-sm:0 4px 12px rgba(0,0,0,.08);
+  --shadow:0 8px 32px rgba(0,0,0,.10);
+  --shadow-lg:0 20px 60px rgba(0,0,0,.14);
+  --shadow-xl:0 32px 80px rgba(0,0,0,.18);
+  --ease:cubic-bezier(.4,0,.2,1);
+  --t:.28s;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;color:var(--text);background:var(--white);line-height:1.6;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit;border:none}
+img{max-width:100%;display:block}
+input,select,textarea{font-family:inherit}
+.page{display:none}
+.page.active{display:block}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ===================== TYPE ===================== */
+.display{font-family:'Playfair Display',serif}
+.label{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.label::before,.label::after{content:'';display:block;width:20px;height:2px;background:var(--teal);border-radius:2px}
+.label.center{justify-content:center}
+h2.headline{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.8rem);line-height:1.18;color:var(--navy)}
+h2.headline em{font-style:italic;color:var(--blue)}
+.sub{font-size:1.05rem;color:var(--muted);line-height:1.75;max-width:560px}
+.sub.center{margin:0 auto;text-align:center}
+
+/* ===================== BUTTONS ===================== */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:50px;font-size:15px;font-weight:700;transition:var(--t) var(--ease);white-space:nowrap;border:2px solid transparent;cursor:pointer}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-primary{background:linear-gradient(135deg,var(--blue-light),var(--blue));color:var(--white);box-shadow:0 4px 20px rgba(37,99,235,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(37,99,235,.45)}
+.btn-white{background:var(--white);color:var(--navy);font-weight:800}
+.btn-white:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-outline-white{background:transparent;color:var(--white);border-color:rgba(255,255,255,.45);backdrop-filter:blur(4px)}
+.btn-outline-white:hover{background:rgba(255,255,255,.12);border-color:var(--white);transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--navy);font-weight:800;box-shadow:0 4px 20px rgba(245,158,11,.32)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(245,158,11,.45)}
+.btn-teal{background:linear-gradient(135deg,var(--teal-light),var(--teal));color:var(--white);box-shadow:0 4px 20px rgba(13,148,136,.28)}
+.btn-teal:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(13,148,136,.4)}
+.btn-sm{padding:10px 20px;font-size:14px}
+.btn-lg{padding:17px 36px;font-size:16px}
+
+/* ===================== NAVBAR ===================== */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:background var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+#nav.solid{background:rgba(255,255,255,.97);backdrop-filter:blur(20px);box-shadow:0 2px 24px rgba(0,0,0,.08)}
+.nav-wrap{max-width:1280px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav-logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.nav-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--blue-light),var(--blue));border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-icon svg{width:24px;height:24px;color:var(--white)}
+.nav-name{font-size:15px;font-weight:800;color:var(--white);line-height:1.2;transition:color var(--t)}
+.nav-name small{display:block;font-size:11px;font-weight:500;opacity:.75}
+#nav.solid .nav-name{color:var(--navy)}
+.nav-links{display:flex;gap:2px;list-style:none}
+.nav-links a{padding:8px 14px;border-radius:8px;font-size:14px;font-weight:600;color:rgba(255,255,255,.9);transition:var(--t) var(--ease)}
+#nav.solid .nav-links a{color:var(--muted)}
+.nav-links a:hover{background:rgba(255,255,255,.15);color:var(--white)}
+#nav.solid .nav-links a:hover{background:var(--surface);color:var(--blue)}
+.nav-links a.act{color:var(--gold-light)}
+#nav.solid .nav-links a.act{color:var(--blue);background:var(--surface)}
+.nav-quote{padding:10px 22px;border-radius:50px;background:var(--white);color:var(--navy);font-size:14px;font-weight:800;box-shadow:var(--shadow-sm);transition:var(--t) var(--ease)}
+#nav.solid .nav-quote{background:linear-gradient(135deg,var(--blue-light),var(--blue));color:var(--white);box-shadow:0 4px 16px rgba(37,99,235,.3)}
+.nav-quote:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);border-radius:2px;transition:var(--t)}
+#nav.solid .hamburger span{background:var(--navy)}
+/* Mobile nav */
+.m-nav{display:none;position:fixed;inset:0;z-index:999;background:var(--navy);flex-direction:column;padding:100px 32px 40px;gap:4px}
+.m-nav.open{display:flex}
+.m-nav a{color:var(--white);font-size:24px;font-weight:700;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);transition:var(--t)}
+.m-nav a:hover{color:var(--gold-light);padding-left:8px}
+.m-nav .m-cta{margin-top:28px}
+
+/* Floating quote pill */
+.float-btn{position:fixed;bottom:28px;right:28px;z-index:980;display:flex;align-items:center;gap:8px;padding:14px 22px;border-radius:50px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--navy);font-weight:800;font-size:14px;box-shadow:0 8px 32px rgba(245,158,11,.42);animation:fp 3s ease-in-out infinite;border:none;cursor:pointer;transition:transform var(--t)}
+@keyframes fp{0%,100%{box-shadow:0 8px 32px rgba(245,158,11,.42)}50%{box-shadow:0 8px 40px rgba(245,158,11,.65)}}
+.float-btn:hover{transform:translateY(-3px) scale(1.02)}
+.float-btn svg{width:18px;height:18px}
+
+/* Toast */
+.toast{position:fixed;top:84px;right:24px;z-index:2000;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow-xl);padding:16px 20px;display:flex;align-items:center;gap:14px;border-left:4px solid var(--teal);max-width:340px;transform:translateX(120%);transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.toast.show{transform:translateX(0)}
+.toast-ico{width:36px;height:36px;border-radius:10px;background:#ecfdf5;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.toast-ico svg{width:20px;height:20px;color:var(--teal)}
+.toast-title{font-size:14px;font-weight:800;color:var(--navy)}
+.toast-msg{font-size:13px;color:var(--muted);margin-top:2px}
+
+/* ===================== HERO ===================== */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#0d2137 0%,#163352 40%,#0d4a6e 70%,#0a3d5f 100%)}
+.hero-pattern{position:absolute;inset:0;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='white' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E")}
+.hero-glow{position:absolute;border-radius:50%;filter:blur(100px);pointer-events:none}
+.hero-glow-1{width:700px;height:700px;background:radial-gradient(circle,rgba(37,99,235,.28),transparent);top:-200px;right:-150px}
+.hero-glow-2{width:500px;height:500px;background:radial-gradient(circle,rgba(13,148,136,.2),transparent);bottom:-100px;left:-80px}
+.hero-glow-3{width:400px;height:400px;background:radial-gradient(circle,rgba(245,158,11,.12),transparent);top:40%;left:35%}
+.hero-inner{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:120px 24px 80px;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+/* hero left */
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.92);padding:8px 18px;border-radius:50px;font-size:13px;font-weight:600;margin-bottom:24px;backdrop-filter:blur(6px)}
+.hero-dot{width:8px;height:8px;background:#4ade80;border-radius:50%;animation:blink 2.2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,5vw,3.9rem);color:var(--white);line-height:1.12;margin-bottom:20px}
+.hero h1 span{display:block;font-style:italic;color:var(--gold-light)}
+.hero-desc{font-size:1.08rem;color:rgba(255,255,255,.78);line-height:1.78;margin-bottom:36px;max-width:490px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:48px}
+.hero-numbers{display:flex;gap:0;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-top:32px}
+.hero-num-item{padding:0 32px 0 0;border-right:1px solid rgba(255,255,255,.12)}
+.hero-num-item:first-child{padding-left:0}
+.hero-num-item:last-child{border-right:none}
+.hero-num{font-size:2rem;font-weight:900;color:var(--white);line-height:1}
+.hero-num-label{font-size:12px;font-weight:500;color:rgba(255,255,255,.55);margin-top:4px}
+/* hero right */
+.hero-right{display:flex;flex-direction:column;gap:14px}
+.hero-card{background:rgba(255,255,255,.09);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:20px;display:flex;align-items:center;gap:16px;color:var(--white);transition:var(--t) var(--ease);cursor:pointer}
+.hero-card:hover{background:rgba(255,255,255,.15);transform:translateX(6px)}
+.hero-card-ico{width:50px;height:50px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hero-card-ico svg{width:26px;height:26px}
+.hero-card-title{font-size:15px;font-weight:700;margin-bottom:3px}
+.hero-card-sub{font-size:13px;color:rgba(255,255,255,.65);line-height:1.45}
+.hero-card-arr{margin-left:auto;opacity:.5;flex-shrink:0;transition:var(--t)}
+.hero-card:hover .hero-card-arr{opacity:1;transform:translateX(3px)}
+.hero-card-arr svg{width:18px;height:18px}
+
+/* ===================== TRUST STRIP ===================== */
+.trust-strip{background:var(--navy-mid);padding:18px 24px}
+.trust-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 0}
+.t-item{display:flex;align-items:center;gap:9px;color:rgba(255,255,255,.82);font-size:13px;font-weight:600;padding:0 24px}
+.t-item svg{width:16px;height:16px;color:var(--gold);flex-shrink:0}
+.t-div{width:1px;height:24px;background:rgba(255,255,255,.12)}
+
+/* ===================== SECTIONS ===================== */
+section{padding:88px 24px}
+.sh{margin-bottom:56px}
+.sh.c{text-align:center}
+.sh.c .label{justify-content:center}
+.sh.c .sub{margin:12px auto 0;text-align:center}
+.sh .sub{margin-top:12px}
+
+/* ===================== ABOUT STRIP ===================== */
+.about-home{background:var(--off-white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.about-home-inner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-img-box{position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-xl)}
+.about-img-box img{width:100%;height:480px;object-fit:cover;object-position:top center;display:block}
+.about-badge{position:absolute;bottom:24px;left:24px;background:var(--white);border-radius:var(--radius);padding:16px 20px;box-shadow:var(--shadow);display:flex;align-items:center;gap:14px}
+.about-badge-ico{width:44px;height:44px;background:linear-gradient(135deg,var(--gold-light),var(--gold));border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.about-badge-ico svg{width:22px;height:22px;color:var(--navy)}
+.about-badge-num{font-size:22px;font-weight:900;color:var(--navy);line-height:1}
+.about-badge-txt{font-size:12px;color:var(--muted);font-weight:500}
+.about-feats{display:flex;flex-direction:column;gap:16px;margin-top:32px}
+.about-feat{display:flex;gap:14px;align-items:flex-start;padding:18px;background:var(--white);border-radius:var(--radius-sm);border:1px solid var(--border);transition:var(--t) var(--ease)}
+.about-feat:hover{border-color:var(--blue);box-shadow:var(--shadow-sm)}
+.about-feat-ico{width:40px;height:40px;border-radius:10px;background:var(--surface);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.about-feat-ico svg{width:20px;height:20px;color:var(--blue)}
+.about-feat-title{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:3px}
+.about-feat-txt{font-size:13px;color:var(--muted);line-height:1.6}
+
+/* ===================== SERVICES GRID ===================== */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:1100px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+.svc-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);padding:28px 22px;text-align:center;transition:var(--t) var(--ease);cursor:pointer;position:relative;overflow:hidden}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue-light),var(--teal));transform:scaleX(0);transform-origin:left;transition:.3s ease}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-ico{width:64px;height:64px;margin:0 auto 18px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:var(--surface);transition:var(--t)}
+.svc-ico svg{width:30px;height:30px;color:var(--blue);transition:var(--t)}
+.svc-card:hover .svc-ico{background:linear-gradient(135deg,var(--blue-light),var(--blue))}
+.svc-card:hover .svc-ico svg{color:var(--white)}
+.svc-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.svc-desc{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:16px}
+.svc-link{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:var(--blue);transition:var(--t)}
+.svc-link svg{width:14px;height:14px}
+.svc-link:hover{gap:8px}
+
+/* ===================== WHY SECTION ===================== */
+.why-sec{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 50%,#0d4060 100%);position:relative;overflow:hidden}
+.why-sec::before{content:'';position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='white'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/svg%3E")}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative;z-index:1}
+@media(max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.why-grid{grid-template-columns:1fr}}
+.why-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:32px 24px;transition:var(--t) var(--ease);backdrop-filter:blur(4px)}
+.why-card:hover{background:rgba(255,255,255,.11);transform:translateY(-4px)}
+.why-n{font-family:'Playfair Display',serif;font-size:2.8rem;font-style:italic;color:rgba(255,255,255,.08);line-height:1;margin-bottom:16px}
+.why-ico{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.why-ico svg{width:26px;height:26px;color:var(--gold-light)}
+.why-title{font-size:17px;font-weight:800;color:var(--white);margin-bottom:10px}
+.why-txt{font-size:13.5px;color:rgba(255,255,255,.65);line-height:1.7}
+
+/* ===================== TESTIMONIALS ===================== */
+.testi-sec{background:linear-gradient(180deg,var(--off-white) 0%,var(--white) 100%)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:900px){.testi-grid{grid-template-columns:1fr}}
+.testi-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);padding:32px;transition:var(--t) var(--ease)}
+.testi-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.testi-stars{display:flex;gap:3px;margin-bottom:16px}
+.testi-stars svg{width:17px;height:17px;fill:var(--gold);color:var(--gold)}
+.testi-txt{font-size:15px;color:var(--text);line-height:1.75;font-style:italic;margin-bottom:24px;position:relative}
+.testi-txt::before{content:'"';font-family:'Playfair Display',serif;font-size:4rem;color:var(--surface);line-height:0;position:absolute;top:12px;left:-4px;pointer-events:none}
+.testi-person{display:flex;align-items:center;gap:13px;padding-top:20px;border-top:1px solid var(--border)}
+.testi-av{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800;color:var(--white);flex-shrink:0}
+.testi-name{font-size:15px;font-weight:800;color:var(--navy)}
+.testi-meta{font-size:12px;color:var(--muted);margin-top:1px}
+
+/* ===================== QUICK QUOTE ===================== */
+.qq-sec{background:linear-gradient(135deg,#eef4ff 0%,#e8faf8 100%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.qq-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+@media(max-width:900px){.qq-inner{grid-template-columns:1fr}}
+.qq-checks{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.qq-checks li{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+.qq-checks li svg{width:18px;height:18px;color:var(--teal);flex-shrink:0}
+.form-card{background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-xl);padding:40px}
+.form-card h3{font-size:20px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.form-card p{font-size:13.5px;color:var(--muted);margin-bottom:24px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:500px){.frow{grid-template-columns:1fr}}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:13px;font-weight:700;color:var(--text);margin-bottom:6px}
+.fg input,.fg select,.fg textarea{width:100%;padding:11px 15px;border:1.5px solid var(--border);border-radius:var(--radius-sm);font-size:14px;color:var(--text);background:var(--off-white);transition:var(--t);outline:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--blue);background:var(--white);box-shadow:0 0 0 4px rgba(37,99,235,.08)}
+.fg textarea{resize:vertical;min-height:80px}
+.form-note{font-size:12px;color:var(--light);display:flex;align-items:center;gap:6px;margin-top:10px;justify-content:center}
+.form-note svg{width:13px;height:13px;color:var(--teal);flex-shrink:0}
+.btn-block{width:100%;justify-content:center;margin-top:4px}
+
+/* ===================== CTA BANNER ===================== */
+.cta-banner{background:linear-gradient(135deg,var(--navy),#163352,#0d4060);position:relative;overflow:hidden;text-align:center}
+.cta-banner::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(37,99,235,.2),transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(13,148,136,.15),transparent 60%)}
+.cta-inner{position:relative;z-index:1}
+.cta-banner h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.9rem);color:var(--white);margin-bottom:14px;line-height:1.2}
+.cta-banner p{font-size:1.05rem;color:rgba(255,255,255,.78);margin-bottom:36px;max-width:500px;margin-left:auto;margin-right:auto}
+.cta-btns{display:flex;justify-content:center;flex-wrap:wrap;gap:16px}
+
+/* ===================== PAGE HERO ===================== */
+.pg-hero{background:linear-gradient(135deg,var(--navy),var(--navy-mid));padding:140px 24px 80px;text-align:center;position:relative;overflow:hidden}
+.pg-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% -10%,rgba(255,255,255,.06),transparent 60%)}
+.pg-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.9);padding:8px 18px;border-radius:50px;font-size:13px;font-weight:600;margin-bottom:18px}
+.pg-pill svg{width:14px;height:14px}
+.pg-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.4rem);color:var(--white);margin-bottom:14px;line-height:1.15;position:relative;z-index:1}
+.pg-hero p{font-size:1.05rem;color:rgba(255,255,255,.78);max-width:520px;margin:0 auto 28px;position:relative;z-index:1}
+.breadcrumb{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,.55);position:relative;z-index:1}
+.breadcrumb a{color:rgba(255,255,255,.55);transition:var(--t)}
+.breadcrumb a:hover{color:var(--white)}
+.breadcrumb svg{width:13px;height:13px}
+
+/* ===================== ABOUT PAGE ===================== */
+.story-inner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+@media(max-width:900px){.story-inner{grid-template-columns:1fr}}
+.story-img{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-xl);position:relative}
+.story-img img{width:100%;height:520px;object-fit:cover;object-position:top center}
+.story-img-badge{position:absolute;bottom:20px;left:20px;right:20px;background:rgba(13,33,55,.88);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius-sm);padding:16px 18px;color:var(--white);display:flex;align-items:center;gap:14px}
+.story-img-badge svg{width:28px;height:28px;color:var(--gold-light);flex-shrink:0}
+.story-img-badge-text{font-size:13px;line-height:1.4;color:rgba(255,255,255,.85)}
+.story-img-badge-text strong{color:var(--white);display:block;font-size:15px;margin-bottom:2px}
+.story-text p{font-size:15px;color:var(--muted);line-height:1.82;margin-bottom:16px}
+.story-text blockquote{border-left:3px solid var(--gold);padding:16px 20px;background:var(--surface);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:15px;font-style:italic;color:var(--text);margin:24px 0;line-height:1.7}
+.mission-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:800px){.mission-cards{grid-template-columns:1fr}}
+.miss-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);padding:28px;text-align:center;transition:var(--t) var(--ease)}
+.miss-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.miss-ico{width:60px;height:60px;margin:0 auto 18px;border-radius:16px;background:var(--surface);display:flex;align-items:center;justify-content:center}
+.miss-ico svg{width:28px;height:28px;color:var(--blue)}
+.miss-title{font-size:17px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.miss-txt{font-size:14px;color:var(--muted);line-height:1.7}
+/* Agent section */
+.agent-sec{background:var(--off-white);border-top:1px solid var(--border)}
+.agent-inner{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+@media(max-width:900px){.agent-inner{grid-template-columns:1fr}}
+.agent-card{background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);overflow:hidden;border:1px solid var(--border)}
+.agent-photo{width:100%;height:320px;object-fit:cover;object-position:top center;display:block}
+.agent-card-body{padding:24px}
+.agent-name{font-size:20px;font-weight:900;color:var(--navy);margin-bottom:4px}
+.agent-role{font-size:14px;color:var(--muted);margin-bottom:18px}
+.agent-tags{display:flex;flex-direction:column;gap:8px}
+.agent-tag{display:flex;align-items:center;gap:8px;background:var(--surface);border-radius:8px;padding:8px 12px;font-size:12.5px;font-weight:700;color:var(--navy)}
+.agent-tag svg{width:14px;height:14px;color:var(--blue);flex-shrink:0}
+.agent-info h3{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);margin-bottom:12px;line-height:1.2}
+.agent-info p{font-size:15px;color:var(--muted);line-height:1.82;margin-bottom:14px}
+.broker-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+@media(max-width:500px){.broker-grid{grid-template-columns:1fr}}
+.broker-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px}
+.broker-item-title{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.broker-item-txt{font-size:13px;color:var(--muted);line-height:1.55}
+
+/* ===================== SERVICES PAGE ===================== */
+.svc-detail{padding:0}
+.svc-row{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:500px}
+@media(max-width:900px){.svc-row{grid-template-columns:1fr}}
+.svc-row:nth-child(even) .svc-row-img{order:2}
+@media(max-width:900px){.svc-row:nth-child(even) .svc-row-img{order:0}}
+.svc-row-img{position:relative;overflow:hidden;min-height:420px}
+.svc-row-img img{width:100%;height:100%;object-fit:cover;transition:.6s ease}
+.svc-row-img:hover img{transform:scale(1.03)}
+.svc-row-img-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,33,55,.55),rgba(13,33,55,.15))}
+.svc-row-content{padding:64px 56px;display:flex;flex-direction:column;justify-content:center;background:var(--white)}
+@media(max-width:1100px){.svc-row-content{padding:48px 36px}}
+@media(max-width:900px){.svc-row-content{padding:48px 28px}}
+.svc-row:nth-child(even) .svc-row-content{background:var(--off-white)}
+.svc-row-content h2{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);margin-bottom:14px;line-height:1.2}
+.svc-row-content p{font-size:15px;color:var(--muted);line-height:1.78;margin-bottom:20px}
+.svc-bens{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.svc-bens li{display:flex;align-items:center;gap:11px;font-size:14px;color:var(--text)}
+.svc-bens li svg{width:18px;height:18px;color:var(--teal);flex-shrink:0}
+/* placeholder for services without photo */
+.svc-placeholder{width:100%;height:100%;min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:var(--white)}
+.svc-placeholder svg{width:72px;height:72px;opacity:.9}
+.svc-placeholder span{font-size:18px;font-weight:700}
+
+/* ===================== QUOTE PAGE ===================== */
+.quote-pg{background:var(--off-white)}
+.quote-pg-inner{display:grid;grid-template-columns:1fr 1.6fr;gap:56px;align-items:start}
+@media(max-width:1000px){.quote-pg-inner{grid-template-columns:1fr}}
+.quote-trust-list{display:flex;flex-direction:column;gap:16px;margin-top:32px}
+.qt-item{display:flex;gap:14px;align-items:flex-start;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px;transition:var(--t)}
+.qt-item:hover{box-shadow:var(--shadow-sm);border-color:var(--blue)}
+.qt-ico{width:46px;height:46px;border-radius:12px;background:var(--surface);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.qt-ico svg{width:22px;height:22px;color:var(--blue)}
+.qt-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.qt-txt{font-size:13px;color:var(--muted);line-height:1.6}
+.quote-form-big{background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-xl);padding:48px}
+@media(max-width:500px){.quote-form-big{padding:28px}}
+
+/* ===================== CONTACT PAGE ===================== */
+.contact-pg{background:var(--off-white)}
+.contact-inner{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:1000px){.contact-inner{grid-template-columns:1fr}}
+.contact-info-card{background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:36px;border:1px solid var(--border)}
+.ci-block{display:flex;gap:14px;align-items:flex-start;padding:18px;background:var(--off-white);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:14px;transition:var(--t)}
+.ci-block:hover{border-color:var(--blue);box-shadow:var(--shadow-xs)}
+.ci-ico{width:44px;height:44px;border-radius:11px;background:var(--surface);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci-ico svg{width:20px;height:20px;color:var(--blue)}
+.ci-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--light);margin-bottom:4px}
+.ci-val{font-size:16px;font-weight:800;color:var(--navy)}
+.ci-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.map-box{background:linear-gradient(135deg,var(--blue-light),var(--teal));border-radius:var(--radius);height:200px;display:flex;align-items:center;justify-content:center;gap:12px;color:var(--white);font-size:16px;font-weight:700;margin-top:8px;cursor:pointer;transition:var(--t)}
+.map-box:hover{opacity:.9}
+.map-box svg{width:28px;height:28px}
+.contact-form-card{background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-xl);padding:40px;border:1px solid var(--border)}
+
+/* ===================== FOOTER ===================== */
+footer{background:#061220;padding:64px 24px 0;color:rgba(255,255,255,.7)}
+.foot-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.07)}
+@media(max-width:1000px){.foot-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.foot-inner{grid-template-columns:1fr}}
+.foot-brand .foot-logo{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.foot-icon{width:42px;height:42px;background:linear-gradient(135deg,var(--blue-light),var(--blue));border-radius:11px;display:flex;align-items:center;justify-content:center}
+.foot-icon svg{width:22px;height:22px;color:var(--white)}
+.foot-logo-name{font-size:15px;font-weight:800;color:var(--white);line-height:1.2}
+.foot-logo-name small{display:block;font-size:11px;color:rgba(255,255,255,.4);font-weight:400}
+.foot-brand p{font-size:14px;line-height:1.72;margin-bottom:22px}
+.foot-social{display:flex;gap:9px}
+.foot-social a{width:36px;height:36px;border-radius:9px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;transition:var(--t)}
+.foot-social a:hover{background:var(--blue);transform:translateY(-2px)}
+.foot-social svg{width:17px;height:17px;color:rgba(255,255,255,.65)}
+.foot-col-title{font-size:14px;font-weight:800;color:var(--white);margin-bottom:18px}
+.foot-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.foot-links a{font-size:14px;color:rgba(255,255,255,.55);transition:var(--t)}
+.foot-links a:hover{color:var(--white);padding-left:4px}
+.foot-contact-item{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:rgba(255,255,255,.55);margin-bottom:13px;line-height:1.5}
+.foot-contact-item svg{width:15px;height:15px;color:var(--gold);flex-shrink:0;margin-top:2px}
+.foot-bottom{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:18px 0;font-size:13px;color:rgba(255,255,255,.35)}
+.foot-bottom-links{display:flex;gap:20px}
+.foot-bottom-links a{color:rgba(255,255,255,.35);transition:var(--t)}
+.foot-bottom-links a:hover{color:rgba(255,255,255,.7)}
+.lic-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:4px 12px;border-radius:20px;font-size:12px;margin-top:16px}
+.lic-badge svg{width:12px;height:12px;color:var(--gold)}
+
+/* ===================== RESPONSIVE ===================== */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:140px}
+  .hero-right{display:none}
+  .about-home-inner{grid-template-columns:1fr;gap:40px}
+  .hero-numbers{gap:0}
+  .hero-num-item{padding:0 20px 0 0}
+}
+@media(max-width:768px){
+  .nav-links,.nav-quote{display:none}
+  .hamburger{display:flex}
+  section{padding:64px 20px}
+  .float-btn .fl-txt{display:none}
+  .testi-grid{grid-template-columns:1fr}
+  .foot-inner{grid-template-columns:1fr 1fr}
+  .foot-bottom{flex-direction:column;text-align:center}
+  .mission-cards{grid-template-columns:1fr}
+  .agent-inner{grid-template-columns:1fr}
+}
+@media(max-width:500px){
+  .hero-numbers{gap:16px 0}
+  .hero-num-item{padding:0 16px 0 0;border-right:none}
+  .foot-inner{grid-template-columns:1fr}
+  .about-home-inner{gap:32px}
+}
+
+/* ===================== ANIMATIONS ===================== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.anim{opacity:0;transform:translateY(20px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
+.anim.visible{opacity:1;transform:translateY(0)}
+
+/* ===== DROPDOWN NAV ===== */
+.nav-dropdown{position:relative}
+.nav-dropdown>a{display:flex;align-items:center;gap:4px}
+.nav-dropdown>a svg{width:14px;height:14px;transition:transform var(--t)}
+.nav-dropdown:hover>a svg{transform:rotate(180deg)}
+.drop-menu{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);
+  background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow-lg);
+  border:1px solid var(--border);padding:10px;min-width:240px;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .22s var(--ease),transform .22s var(--ease);
+  transform:translateX(-50%) translateY(-8px);z-index:200}
+.nav-dropdown:hover .drop-menu{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0)}
+.drop-item{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:var(--radius-sm);
+  transition:var(--t) var(--ease);cursor:pointer;border:none;background:none;width:100%;text-align:left}
+.drop-item:hover{background:var(--surface)}
+.drop-ico{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.drop-ico svg{width:18px;height:18px}
+.drop-label{font-size:13px;font-weight:700;color:var(--navy)}
+.drop-sub{font-size:11px;color:var(--muted);margin-top:1px}
+.drop-divider{height:1px;background:var(--border);margin:6px 0}
+
+/* ===== INDIVIDUAL SERVICE PAGE STYLES ===== */
+.svc-page-hero{min-height:420px;position:relative;display:flex;align-items:flex-end;overflow:hidden}
+.svc-page-hero-bg{position:absolute;inset:0}
+.svc-page-hero-overlay{position:absolute;inset:0;background:linear-gradient(to right,rgba(13,33,55,.92) 40%,rgba(13,33,55,.5))}
+.svc-page-hero-content{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:140px 24px 64px;width:100%}
+.svc-page-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.9);padding:7px 16px;border-radius:50px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px}
+.svc-page-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.4rem);color:var(--white);line-height:1.14;margin-bottom:16px;max-width:640px}
+.svc-page-hero p{font-size:1.05rem;color:rgba(255,255,255,.82);line-height:1.75;max-width:540px;margin-bottom:28px}
+.svc-page-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+.svc-breadcrumb{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,.55)}
+.svc-breadcrumb a{color:rgba(255,255,255,.55);transition:color var(--t)}
+.svc-breadcrumb a:hover{color:rgba(255,255,255,.9)}
+.svc-breadcrumb svg{width:14px;height:14px}
+
+.svc-pg-intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:768px){.svc-pg-intro{grid-template-columns:1fr}}
+.svc-pg-img{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-xl)}
+.svc-pg-img-placeholder{height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:white}
+.svc-pg-img-placeholder svg{width:72px;height:72px;opacity:.85}
+.svc-pg-img-placeholder span{font-size:18px;font-weight:700}
+.svc-pg-content p{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:16px}
+.svc-pg-content h2{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3vw,2.3rem);color:var(--navy);margin-bottom:14px}
+
+.coverage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:48px}
+.cov-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);padding:28px 24px;transition:var(--t) var(--ease)}
+.cov-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--blue)}
+.cov-ico{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--surface);margin-bottom:16px}
+.cov-ico svg{width:26px;height:26px;color:var(--blue)}
+.cov-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.cov-txt{font-size:13px;color:var(--muted);line-height:1.65}
+
+.faq-list{display:flex;flex-direction:column;gap:12px;margin-top:40px}
+.faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;cursor:pointer;font-size:15px;font-weight:700;color:var(--navy);gap:12px;transition:background var(--t)}
+.faq-q:hover{background:var(--surface)}
+.faq-q svg{width:20px;height:20px;flex-shrink:0;color:var(--blue);transition:transform var(--t)}
+.faq-item.open .faq-q svg{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 24px 20px;font-size:14px;color:var(--muted);line-height:1.75}
+.faq-item.open .faq-a{display:block}
+
+.process-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-top:40px;counter-reset:steps}
+.p-step{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px 24px;position:relative;counter-increment:steps;transition:var(--t)}
+.p-step:hover{box-shadow:var(--shadow);border-color:var(--blue)}
+.p-step-num{font-family:'Playfair Display',serif;font-size:3rem;color:var(--surface);line-height:1;margin-bottom:16px;font-weight:700}
+.p-step-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.p-step-txt{font-size:13px;color:var(--muted);line-height:1.65}
+
+.svc-alt-bg{background:var(--off-white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:40px}
+.rel-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px 20px;text-align:center;cursor:pointer;transition:var(--t)}
+.rel-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--blue)}
+.rel-ico{width:52px;height:52px;border-radius:14px;background:var(--surface);display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.rel-ico svg{width:26px;height:26px;color:var(--blue)}
+.rel-title{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.rel-desc{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="nav">
+  <div class="nav-wrap">
+    <a class="nav-logo" href="#" onclick="go('home');return false">
+      <div class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div class="nav-name">Whitley Insurance Solutions<small>Independent Insurance Brokerage</small></div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" onclick="go('home');return false" data-p="home" class="act">Home</a></li>
+      <li><a href="#" onclick="go('about');return false" data-p="about">About</a></li>
+      <li class="nav-dropdown">
+        <a href="#" onclick="go('services');return false" data-p="services">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="drop-menu">
+          <button class="drop-item" onclick="go('medicare')">
+            <div class="drop-ico" style="background:#e0f2fe"><svg viewBox="0 0 24 24" fill="none" stroke="#0369a1" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <div><div class="drop-label">Medicare Health Plans</div><div class="drop-sub">Plans for individuals 65+</div></div>
+          </button>
+          <button class="drop-item" onclick="go('grouphealth')">
+            <div class="drop-ico" style="background:#dcfce7"><svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+            <div><div class="drop-label">Group Health Benefits</div><div class="drop-sub">Employer-sponsored plans</div></div>
+          </button>
+          <button class="drop-item" onclick="go('life')">
+            <div class="drop-ico" style="background:#fee2e2"><svg viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+            <div><div class="drop-label">Life Insurance</div><div class="drop-sub">Term, whole & universal</div></div>
+          </button>
+          <div class="drop-divider"></div>
+          <button class="drop-item" onclick="go('ltc')">
+            <div class="drop-ico" style="background:#d1fae5"><svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><div class="drop-label">Long Term Care</div><div class="drop-sub">Plan for future care needs</div></div>
+          </button>
+          <button class="drop-item" onclick="go('disability')">
+            <div class="drop-ico" style="background:#e0e7ff"><svg viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <div><div class="drop-label">Disability Insurance</div><div class="drop-sub">Protect your income</div></div>
+          </button>
+          <button class="drop-item" onclick="go('dental')">
+            <div class="drop-ico" style="background:#f3e8ff"><svg viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M8 8s0 4 4 4 4-4 4-4"/><path d="M6 20v-2a6 6 0 0112 0v2"/></svg></div>
+            <div><div class="drop-label">Dental Plans</div><div class="drop-sub">Individual & group dental</div></div>
+          </button>
+        </div>
+      </li>
+      <li><a href="#" onclick="go('quote');return false" data-p="quote">Get a Quote</a></li>
+      <li><a href="#" onclick="go('contact');return false" data-p="contact">Contact</a></li>
+    </ul>
+    <button class="nav-quote" onclick="go('quote')">Request a Quote</button>
+    <button class="hamburger" id="hbg" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile nav -->
+<div class="m-nav" id="mNav">
+  <a href="#" onclick="go('home');toggleMenu();return false">Home</a>
+  <a href="#" onclick="go('about');toggleMenu();return false">About Lisa</a>
+  <a href="#" onclick="go('services');toggleMenu();return false">All Services</a>
+  <a href="#" onclick="go('medicare');toggleMenu();return false" style="font-size:18px;padding-left:16px;color:rgba(255,255,255,.75)">↳ Medicare Health Plans</a>
+  <a href="#" onclick="go('grouphealth');toggleMenu();return false" style="font-size:18px;padding-left:16px;color:rgba(255,255,255,.75)">↳ Group Health Benefits</a>
+  <a href="#" onclick="go('life');toggleMenu();return false" style="font-size:18px;padding-left:16px;color:rgba(255,255,255,.75)">↳ Life Insurance</a>
+  <a href="#" onclick="go('ltc');toggleMenu();return false" style="font-size:18px;padding-left:16px;color:rgba(255,255,255,.75)">↳ Long Term Care</a>
+  <a href="#" onclick="go('disability');toggleMenu();return false" style="font-size:18px;padding-left:16px;color:rgba(255,255,255,.75)">↳ Disability Insurance</a>
+  <a href="#" onclick="go('dental');toggleMenu();return false" style="font-size:18px;padding-left:16px;color:rgba(255,255,255,.75)">↳ Dental Plans</a>
+  <a href="#" onclick="go('quote');toggleMenu();return false">Get a Quote</a>
+  <a href="#" onclick="go('contact');toggleMenu();return false">Contact</a>
+  <button class="btn btn-gold btn-lg m-cta" onclick="go('quote');toggleMenu()">Request a Free Quote</button>
+</div>
+
+<!-- Floating CTA -->
+<button class="float-btn" onclick="go('quote')">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+  <span class="fl-txt">Free Quote</span>
+</button>
+
+<!-- Toast -->
+<div class="toast" id="toast">
+  <div class="toast-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+  <div><div class="toast-title" id="toastTitle">Quote Request Sent!</div><div class="toast-msg" id="toastMsg">We'll contact you within 24 hours.</div></div>
+</div>
+
+<!-- ================================================
+     HOME PAGE
+================================================ -->
+<div class="page active" id="pg-home">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-glow hero-glow-3"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-pill"><span class="hero-dot"></span>Trusted Independent Broker Since 2017</div>
+        <h1>Insurance Made Simple.<span>Protection You Can Trust.</span></h1>
+        <p class="hero-desc">Helping individuals and businesses find the right insurance coverage with expert guidance and personalized service — Medicare, Life, Group Health, Long Term Care, Disability, and Dental.</p>
+        <div class="hero-btns">
+          <button class="btn btn-gold btn-lg" onclick="go('quote')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            Request a Quote
+          </button>
+          <button class="btn btn-outline-white btn-lg" onclick="go('contact')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.4 19.79 19.79 0 01.02 2.81a2 2 0 012-2.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.92a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Speak With an Agent
+          </button>
+        </div>
+        <div class="hero-numbers">
+          <div class="hero-num-item"><div class="hero-num">500+</div><div class="hero-num-label">Clients Protected</div></div>
+          <div class="hero-num-item" style="padding-left:32px"><div class="hero-num">25+</div><div class="hero-num-label">Carrier Partners</div></div>
+          <div class="hero-num-item" style="padding-left:32px"><div class="hero-num">7+</div><div class="hero-num-label">Years of Service</div></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card" onclick="go('medicare')">
+          <div class="hero-card-ico" style="background:rgba(56,189,248,.18)"><svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <div><div class="hero-card-title">Medicare Health Plans</div><div class="hero-card-sub">Expert guidance for seniors 65+ navigating Medicare options</div></div>
+          <div class="hero-card-arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+        <div class="hero-card" onclick="go('life')">
+          <div class="hero-card-ico" style="background:rgba(20,184,166,.18)"><svg viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+          <div><div class="hero-card-title">Life & Long Term Care</div><div class="hero-card-sub">Protect your family's future and plan for long-term care needs</div></div>
+          <div class="hero-card-arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+        <div class="hero-card" onclick="go('grouphealth')">
+          <div class="hero-card-ico" style="background:rgba(245,158,11,.18)"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+          <div><div class="hero-card-title">Group Health & Dental</div><div class="hero-card-sub">Comprehensive benefits packages for employers and their teams</div></div>
+          <div class="hero-card-arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="trust-inner">
+      <div class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Licensed Independent Broker</div>
+      <div class="t-div"></div>
+      <div class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Fast Quote Turnaround</div>
+      <div class="t-div"></div>
+      <div class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>No-Obligation Quotes</div>
+      <div class="t-div"></div>
+      <div class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>500+ Clients Served</div>
+      <div class="t-div"></div>
+      <div class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>25+ Carrier Partners</div>
+    </div>
+  </div>
+
+  <!-- About (Home) -->
+  <section class="about-home">
+    <div class="container">
+      <div class="about-home-inner">
+        <div class="about-img-box anim">
+          <img src="https://i.imgur.com/ezYVPDa.png" alt="Lisa Whitley — Licensed Insurance Agent" loading="lazy">
+          <div class="about-badge">
+            <div class="about-badge-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><div class="about-badge-num">7+ Years</div><div class="about-badge-txt">Serving Our Community</div></div>
+          </div>
+        </div>
+        <div class="anim">
+          <div class="label">About the Agency</div>
+          <h2 class="headline" style="margin-top:12px">Your Trusted Independent Insurance Partner</h2>
+          <p class="sub" style="margin-top:12px">Founded in 2017, Whitley Insurance Solutions is dedicated to helping individuals and businesses find the best coverage — with honest, expert guidance and a personal touch you won't find at the big companies.</p>
+          <div class="about-feats">
+            <div class="about-feat">
+              <div class="about-feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+              <div><div class="about-feat-title">Truly Independent</div><div class="about-feat-txt">We work with 25+ top-rated carriers, so we find the best coverage at the best price — no bias, no quotas.</div></div>
+            </div>
+            <div class="about-feat">
+              <div class="about-feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+              <div><div class="about-feat-title">Personalized Service</div><div class="about-feat-txt">Every client gets a thorough review. We listen first, then recommend coverage that truly fits your life.</div></div>
+            </div>
+            <div class="about-feat">
+              <div class="about-feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07"/></svg></div>
+              <div><div class="about-feat-title">Ongoing Support</div><div class="about-feat-txt">From enrollment to claims, we're your advocate every step of the way — not just at renewal time.</div></div>
+            </div>
+          </div>
+          <button class="btn btn-primary" style="margin-top:28px" onclick="go('about')">Learn More About Us &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section style="background:var(--off-white);border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div class="sh c">
+        <div class="label center">What We Cover</div>
+        <h2 class="headline" style="margin-top:12px">Comprehensive Insurance Solutions</h2>
+        <p class="sub center" style="margin-top:12px">From individuals and families to small businesses, we offer coverage for every stage of life with 25+ top-rated carrier partners.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card anim" onclick="go('medicare')">
+          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <div class="svc-title">Medicare Health Plans</div>
+          <p class="svc-desc">Navigate Medicare Advantage, Supplement, and Part D plans with expert guidance for those 65+.</p>
+          <a class="svc-link" href="#">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="svc-card anim" onclick="go('grouphealth')">
+          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><rect x="14" y="14" width="8" height="7" rx="1"/><path d="M18 14v-2a2 2 0 00-2-2h-1"/></svg></div>
+          <div class="svc-title">Group Health Benefits</div>
+          <p class="svc-desc">Employer-sponsored health plans that attract and retain top talent for businesses of all sizes.</p>
+          <a class="svc-link" href="#">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="svc-card anim" onclick="go('life')">
+          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+          <div class="svc-title">Life Insurance</div>
+          <p class="svc-desc">Protect your family's financial future with term, whole, or universal life coverage tailored to your goals.</p>
+          <a class="svc-link" href="#">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="svc-card anim" onclick="go('ltc')">
+          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/><circle cx="17" cy="8" r="3"/><path d="M17 11v6"/></svg></div>
+          <div class="svc-title">Long Term Care</div>
+          <p class="svc-desc">Plan ahead for future care needs and protect your assets from the high cost of extended care.</p>
+          <a class="svc-link" href="#">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="svc-card anim" onclick="go('disability')">
+          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div class="svc-title">Disability Insurance</div>
+          <p class="svc-desc">Protect your income if illness or injury prevents you from working. Your paycheck deserves protection too.</p>
+          <a class="svc-link" href="#">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="svc-card anim" onclick="go('dental')">
+          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M8 8s0 4 4 4 4-4 4-4"/><path d="M6 20v-2a6 6 0 0112 0v2"/></svg></div>
+          <div class="svc-title">Dental Plans</div>
+          <p class="svc-desc">Individual and group dental coverage for preventive, basic, and major dental care needs.</p>
+          <a class="svc-link" href="#">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-sec">
+    <div class="container">
+      <div class="sh c" style="color:white">
+        <div class="label" style="color:var(--gold-light)">Why Whitley Insurance</div>
+        <h2 class="headline" style="margin-top:12px;color:white">The Smarter Way to Buy Insurance</h2>
+        <p class="sub center" style="margin-top:12px;color:rgba(255,255,255,.7)">As an independent broker, we shop all the top carriers to find you the best value — with no bias and no pressure.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card anim">
+          <div class="why-n">01</div>
+          <div class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+          <div class="why-title">Independent Broker</div>
+          <p class="why-txt">We're not tied to any single carrier. We compare 25+ top-rated insurance companies to find the best fit for your needs and budget.</p>
+        </div>
+        <div class="why-card anim">
+          <div class="why-n">02</div>
+          <div class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+          <div class="why-title">Personalized Coverage</div>
+          <p class="why-txt">No one-size-fits-all policies here. We take time to understand your unique situation and recommend coverage that genuinely fits.</p>
+        </div>
+        <div class="why-card anim">
+          <div class="why-n">03</div>
+          <div class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <div class="why-title">Fast Quotes</div>
+          <p class="why-txt">Our streamlined process delivers competitive quotes quickly. Typically within 24 hours so you can make confident decisions without delay.</p>
+        </div>
+        <div class="why-card anim">
+          <div class="why-n">04</div>
+          <div class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="why-title">Trusted Partners</div>
+          <p class="why-txt">We partner exclusively with A-rated, financially stable insurance carriers — so you can count on your coverage when it matters most.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testi-sec">
+    <div class="container">
+      <div class="sh c">
+        <div class="label center">Client Stories</div>
+        <h2 class="headline" style="margin-top:12px">What Our Clients Say</h2>
+        <p class="sub center" style="margin-top:12px">Real experiences from people who trust Whitley Insurance Solutions to protect what matters most.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card anim">
+          <div class="testi-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p class="testi-txt">Lisa made the Medicare enrollment process so much easier than I expected. She explained everything clearly and found me a plan that saved me over $200 a month. I couldn't be happier with the service!</p>
+          <div class="testi-person">
+            <div class="testi-av" style="background:linear-gradient(135deg,#1a56db,#0d9488)">D</div>
+            <div><div class="testi-name">Dorothy M.</div><div class="testi-meta">Medicare Client · Retired Educator</div></div>
+          </div>
+        </div>
+        <div class="testi-card anim">
+          <div class="testi-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p class="testi-txt">As a small business owner, finding the right commercial insurance felt overwhelming. Whitley Insurance took the time to understand my needs and found comprehensive coverage at a price I could actually afford.</p>
+          <div class="testi-person">
+            <div class="testi-av" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">M</div>
+            <div><div class="testi-name">Marcus T.</div><div class="testi-meta">Business Insurance · Restaurant Owner</div></div>
+          </div>
+        </div>
+        <div class="testi-card anim">
+          <div class="testi-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p class="testi-txt">Lisa helped me find an affordable life insurance policy when I thought it was out of my budget. She compared multiple carriers and found me better coverage than I expected. I've already referred her to three friends and family members!</p>
+          <div class="testi-person">
+            <div class="testi-av" style="background:linear-gradient(135deg,#0d9488,#1a56db)">S</div>
+            <div><div class="testi-name">Sarah K.</div><div class="testi-meta">Life Insurance Client · Young Family</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Quote Form -->
+  <section class="qq-sec">
+    <div class="container">
+      <div class="qq-inner">
+        <div class="anim">
+          <div class="label">Get Started Today</div>
+          <h2 class="headline" style="margin-top:12px">Get Your Free Insurance Quote</h2>
+          <p class="sub" style="margin-top:12px">No obligation. No pressure. Just straightforward advice and competitive quotes from top-rated carriers.</p>
+          <ul class="qq-checks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Compare multiple carriers in one place</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Licensed agents available to answer questions</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Fast response — typically within 24 hours</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>No hidden fees or obligations — ever</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Personalized coverage recommendations</li>
+          </ul>
+        </div>
+        <div class="form-card anim">
+          <h3>Request a Free Quote</h3>
+          <p>Fill out the form and we'll be in touch shortly.</p>
+          <form onsubmit="handleForm(event,'Quote Request Sent!','A licensed agent will contact you within 24 hours.')">
+            <div class="frow">
+              <div class="fg"><label>First Name</label><input type="text" placeholder="Jane" required></div>
+              <div class="fg"><label>Last Name</label><input type="text" placeholder="Smith" required></div>
+            </div>
+            <div class="fg"><label>Email</label><input type="email" placeholder="jane@example.com" required></div>
+            <div class="fg"><label>Phone</label><input type="tel" placeholder="(555) 123-4567"></div>
+            <div class="fg"><label>Insurance Type</label>
+              <select required>
+                <option value="">Select a type...</option>
+                <option>Medicare Health Plans</option>
+                <option>Group Health Benefits</option>
+                <option>Life Insurance</option>
+                <option>Long Term Care</option>
+                <option>Disability Insurance</option>
+                <option>Dental Plans</option>
+                <option>Multiple / Not Sure</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              Get My Free Quote
+            </button>
+            <p class="form-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>No obligation. A licensed agent will contact you shortly.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>Ready to Protect What Matters Most?</h2>
+        <p>Speak with a licensed insurance advisor today. Honest guidance. No pressure. Just the right coverage for your life.</p>
+        <div class="cta-btns">
+          <button class="btn btn-gold btn-lg" onclick="go('quote')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Request a Quote</button>
+          <button class="btn btn-outline-white btn-lg" onclick="go('contact')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.4 19.79 19.79 0 01.02 2.81a2 2 0 012-2.18h3"/></svg>(555) 867-5309</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================================================
+     ABOUT PAGE
+================================================ -->
+<div class="page" id="pg-about">
+  <div class="pg-hero">
+    <div class="pg-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>About Whitley Insurance Solutions</div>
+    <h1>Your Trusted Insurance Partner</h1>
+    <p>Independent. Experienced. Dedicated to protecting what matters most to you and your family.</p>
+    <div class="breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span>About Us</span></div>
+  </div>
+
+  <!-- Our Story -->
+  <section>
+    <div class="container">
+      <div class="story-inner">
+        <div class="anim">
+          <div class="story-img">
+            <img src="https://i.imgur.com/ezYVPDa.png" alt="Lisa Whitley — Founder & Licensed Insurance Agent">
+            <div class="story-img-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div class="story-img-badge-text"><strong>Lisa Whitley</strong>Licensed Insurance Agent & Founder, Est. 2017</div>
+            </div>
+          </div>
+        </div>
+        <div class="story-text anim">
+          <div class="label">Our Story</div>
+          <h2 class="headline" style="margin-top:12px">Built on Trust. Driven by Purpose.</h2>
+          <p style="margin-top:16px">Whitley Insurance Solutions was founded in 2017 with a simple but powerful mission: make insurance easier, more transparent, and more personal. Too many people were confused by overly complex policies, misled by captive agents, or left without adequate coverage when they needed it most.</p>
+          <p>As an independent insurance brokerage, we set out to change that. We built our agency on the belief that every client deserves honest guidance, a full range of options, and an advocate who puts their best interest first — not any single carrier's agenda.</p>
+          <p>Since opening our doors, we've helped over 500 individuals and businesses across the region find coverage that truly fits their lives and budgets. From families protecting their futures with life and disability coverage, to seniors navigating Medicare and business owners securing group health benefits for their teams — we're proud to serve them all.</p>
+          <blockquote>"I started this agency because I saw too many people overpaying for coverage they didn't need — or worse, underinsured when they needed it most. My goal is simple: make insurance work for you." <strong>— Lisa Whitley, Founder</strong></blockquote>
+          <button class="btn btn-primary" onclick="go('quote')">Work With Lisa Today &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Values -->
+  <section style="background:var(--off-white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div class="sh c">
+        <div class="label center">Mission & Values</div>
+        <h2 class="headline" style="margin-top:12px">What Drives Everything We Do</h2>
+        <p class="sub center" style="margin-top:12px">Our core values shape every interaction, every recommendation, and every relationship we build.</p>
+      </div>
+      <div class="mission-cards">
+        <div class="miss-card anim">
+          <div class="miss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="miss-title">Integrity First</div>
+          <p class="miss-txt">We give honest recommendations based on what's best for you — even if that means suggesting less coverage than you requested. No upsells. No pressure. Ever.</p>
+        </div>
+        <div class="miss-card anim">
+          <div class="miss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg></div>
+          <div class="miss-title">Client-Centered</div>
+          <p class="miss-txt">Every decision we make is guided by one question: "Is this in the best interest of our client?" We treat every person like family, with the care and attention they deserve.</p>
+        </div>
+        <div class="miss-card anim">
+          <div class="miss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="miss-title">Lifelong Partnership</div>
+          <p class="miss-txt">Our relationship doesn't end when you sign your policy. We're your ongoing insurance partner — there for renewals, life changes, and claims when you need us most.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet Lisa / Independent Broker -->
+  <section class="agent-sec">
+    <div class="container">
+      <div class="sh">
+        <div class="label">Meet the Agent</div>
+        <h2 class="headline" style="margin-top:12px">Why Work With an Independent Broker?</h2>
+      </div>
+      <div class="agent-inner">
+        <div class="agent-card anim">
+          <img class="agent-photo" src="https://i.imgur.com/ezYVPDa.png" alt="Lisa Whitley — Licensed Insurance Agent">
+          <div class="agent-card-body">
+            <div class="agent-name">Lisa Whitley</div>
+            <div class="agent-role">Licensed Insurance Agent & Founder</div>
+            <div class="agent-tags">
+              <div class="agent-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Licensed Insurance Agent</div>
+              <div class="agent-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Medicare Certified Specialist</div>
+              <div class="agent-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>7+ Years Experience</div>
+              <div class="agent-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>500+ Clients Served</div>
+              <div class="agent-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>25+ Carrier Partnerships</div>
+            </div>
+          </div>
+        </div>
+        <div class="agent-info anim">
+          <h3>Your Advocate, Not a Captive Agent</h3>
+          <p>As a licensed independent insurance broker, Lisa Whitley is not captive to any single insurance company. This means you get access to dozens of top-rated carriers and truly unbiased advice focused entirely on your best interest — not any company's sales quota.</p>
+          <p>With over 7 years of experience and specialized expertise in Medicare Health Plans, Life Insurance, Group Health Benefits, Long Term Care, Disability, and Dental, Lisa has helped hundreds of families and businesses across the region find smarter, more affordable protection.</p>
+          <p>When you work with Lisa, you get a dedicated advisor who takes time to understand your situation, explains your options in plain language, and is there for you long after the policy is signed.</p>
+          <div class="broker-grid">
+            <div class="broker-item"><div class="broker-item-title">More Options</div><div class="broker-item-txt">Compare rates from 25+ top carriers, all in one place.</div></div>
+            <div class="broker-item"><div class="broker-item-title">Unbiased Advice</div><div class="broker-item-txt">No quotas or carrier loyalty — just honest guidance.</div></div>
+            <div class="broker-item"><div class="broker-item-title">One Point of Contact</div><div class="broker-item-txt">All your policies managed through one trusted advisor.</div></div>
+            <div class="broker-item"><div class="broker-item-title">Claims Advocacy</div><div class="broker-item-txt">Lisa goes to bat for you when you need to file a claim.</div></div>
+          </div>
+          <button class="btn btn-primary" style="margin-top:28px" onclick="go('contact')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07"/></svg>
+            Speak With Lisa Today
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================================================
+     SERVICES PAGE
+================================================ -->
+<div class="page" id="pg-services">
+  <div class="pg-hero">
+    <div class="pg-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Our Insurance Services</div>
+    <h1>Coverage for Every Stage of Life</h1>
+    <p>Medicare Health Plans, Group Health Benefits, Life Insurance, Long Term Care, Disability, and Dental — expert guidance for every need.</p>
+    <div class="breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span>Services</span></div>
+  </div>
+
+  <div class="svc-detail">
+
+    <!-- Medicare -->
+    <div class="svc-row">
+      <div class="svc-row-img">
+        <img src="https://i.imgur.com/UuO6q1A.jpeg" alt="Medicare Insurance — Whitley Insurance Solutions" loading="lazy">
+        <div class="svc-row-img-overlay"></div>
+      </div>
+      <div class="svc-row-content">
+        <div class="label">Medicare Insurance</div>
+        <h2>Navigating Medicare Made Easy</h2>
+        <p>Coverage options designed to help individuals 65+ navigate Medicare plans and supplemental coverage. Turning 65 or helping a loved one? The process can feel overwhelming — we simplify it all.</p>
+        <ul class="svc-bens">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Medicare Advantage (Part C) plan comparisons</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Medicare Supplement (Medigap) coverage options</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Part D Prescription Drug Plan enrollment guidance</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Annual plan review to ensure continued best value</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Expert guidance on enrollment periods and deadlines</li>
+        </ul>
+        <button class="btn btn-primary" onclick="go('quote')">Get a Medicare Quote &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Life Insurance -->
+    <div class="svc-row">
+      <div class="svc-row-img">
+        <div class="svc-placeholder" style="background:linear-gradient(135deg,#881337,#be123c)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <span>Life Insurance</span>
+        </div>
+      </div>
+      <div class="svc-row-content">
+        <div class="label">Life Insurance</div>
+        <h2>Protect Your Family's Financial Future</h2>
+        <p>Life insurance is one of the most important financial tools you can have. Whether you need affordable term coverage or permanent protection that builds cash value, we help you find the right solution for your family's needs and long-term goals.</p>
+        <ul class="svc-bens">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Term life insurance for affordable, temporary coverage</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Whole life insurance for lifelong, permanent protection</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Universal life with flexible premiums and cash value</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Final expense and burial insurance options</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Coverage available for all health profiles and ages</li>
+        </ul>
+        <button class="btn btn-primary" onclick="go('quote')">Get a Life Insurance Quote &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Business -->
+    <div class="svc-row">
+      <div class="svc-row-img">
+        <div class="svc-placeholder" style="background:linear-gradient(135deg,#92400e,#d97706)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+          <span>Business Insurance</span>
+        </div>
+      </div>
+      <div class="svc-row-content">
+        <div class="label">Business Insurance</div>
+        <h2>Protect Your Business at Every Stage</h2>
+        <p>Running a business comes with real risks. Whether you're a sole proprietor, a growing startup, or an established company, the right commercial insurance coverage is essential to protect your livelihood, employees, and assets.</p>
+        <ul class="svc-bens">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>General liability for businesses of all sizes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Commercial property & Business Owner's Policy (BOP)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Workers' compensation and employer liability</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Professional liability and errors & omissions (E&O)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Key person life insurance to protect your business continuity</li>
+        </ul>
+        <button class="btn btn-primary" onclick="go('quote')">Get a Business Quote &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Group Health Benefits -->
+    <div class="svc-row">
+      <div class="svc-row-img">
+        <div class="svc-placeholder" style="background:linear-gradient(135deg,#0f4c75,#1a7fc1)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          <span>Group Health Benefits</span>
+        </div>
+      </div>
+      <div class="svc-row-content">
+        <div class="label">Group Health Benefits</div>
+        <h2>Attract & Retain Top Talent with Great Benefits</h2>
+        <p>Offering group health benefits is one of the most impactful things a business can do for its employees and its bottom line. We help employers of all sizes design benefit packages that are competitive, affordable, and compliant — taking the complexity off your plate.</p>
+        <ul class="svc-bens">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Group medical, dental, and vision plan options</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Small business and large group plan comparisons</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>ACA-compliant health plan guidance and enrollment</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Self-funded and level-funded plan structures</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Open enrollment support and ongoing HR assistance</li>
+        </ul>
+        <button class="btn btn-primary" onclick="go('quote')">Get a Group Health Quote &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Long Term Care -->
+    <div class="svc-row">
+      <div class="svc-row-img">
+        <div class="svc-placeholder" style="background:linear-gradient(135deg,#065f46,#0d9488)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><circle cx="17" cy="8" r="3"/><path d="M17 11v6"/><path d="M14 17h6"/></svg>
+          <span>Long Term Care</span>
+        </div>
+      </div>
+      <div class="svc-row-content">
+        <div class="label">Long Term Care</div>
+        <h2>Plan Ahead. Protect What You've Built.</h2>
+        <p>Long term care insurance helps cover the cost of assisted living, nursing home care, or in-home care when chronic illness, disability, or the natural aging process makes it necessary. Without a plan, these costs can quickly deplete your retirement savings.</p>
+        <ul class="svc-bens">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Coverage for in-home care, assisted living, and nursing facilities</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Protect your retirement assets from care costs</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Traditional and hybrid long term care policy options</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Inflation protection riders available</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Relieve the financial burden on your family</li>
+        </ul>
+        <button class="btn btn-primary" onclick="go('quote')">Get a Long Term Care Quote &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Disability -->
+    <div class="svc-row">
+      <div class="svc-row-img">
+        <div class="svc-placeholder" style="background:linear-gradient(135deg,#1e3a5f,#1a56db)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span>Disability Insurance</span>
+        </div>
+      </div>
+      <div class="svc-row-content">
+        <div class="label">Disability Insurance</div>
+        <h2>Protect Your Most Important Asset — Your Income</h2>
+        <p>Your ability to earn an income is your greatest financial asset. Disability insurance replaces a portion of your income if you're unable to work due to an illness or injury — keeping your bills paid and your family financially secure while you recover.</p>
+        <ul class="svc-bens">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Short-term and long-term disability coverage options</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Individual and group disability plans available</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Own-occupation and any-occupation policy definitions</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Typically replaces 60–70% of your pre-disability income</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Business overhead expense coverage for self-employed professionals</li>
+        </ul>
+        <button class="btn btn-primary" onclick="go('quote')">Get a Disability Insurance Quote &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Dental -->
+    <div class="svc-row">
+      <div class="svc-row-img">
+        <div class="svc-placeholder" style="background:linear-gradient(135deg,#4a1d96,#7c3aed)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M8 8s0 4 4 4 4-4 4-4"/><path d="M6 20v-2a6 6 0 0112 0v2"/></svg>
+          <span>Dental Plans</span>
+        </div>
+      </div>
+      <div class="svc-row-content">
+        <div class="label">Dental Plans</div>
+        <h2>Smile Confidently with the Right Dental Coverage</h2>
+        <p>Good dental health is a critical part of your overall well-being. Whether you're looking for individual dental coverage or a group plan for your employees, we help you find options that cover routine cleanings through major dental work at rates that fit your budget.</p>
+        <ul class="svc-bens">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Preventive care: exams, cleanings, and x-rays</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Basic restorative: fillings, extractions, and root canals</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Major services: crowns, bridges, and dentures</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Individual, family, and group dental options</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Stand-alone and bundled dental + vision plans</li>
+        </ul>
+        <button class="btn btn-primary" onclick="go('quote')">Get a Dental Plan Quote &rarr;</button>
+      </div>
+    </div>
+
+  </div><!-- end svc-detail -->
+
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>Not Sure Which Coverage You Need?</h2>
+        <p>Our licensed advisors will review your situation at no cost and recommend the right insurance solutions for your unique needs.</p>
+        <div class="cta-btns">
+          <button class="btn btn-gold btn-lg" onclick="go('quote')">Request a Free Quote</button>
+          <button class="btn btn-outline-white btn-lg" onclick="go('contact')">Contact an Advisor</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================================================
+     QUOTE PAGE
+================================================ -->
+<div class="page" id="pg-quote">
+  <div class="pg-hero">
+    <div class="pg-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Free, No-Obligation Quote</div>
+    <h1>Get Your Free Insurance Quote</h1>
+    <p>Fill out the form below and a licensed agent will contact you within 24 hours with personalized coverage options.</p>
+    <div class="breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span>Request a Quote</span></div>
+  </div>
+
+  <section class="quote-pg">
+    <div class="container">
+      <div class="quote-pg-inner">
+        <div class="anim">
+          <div class="label">Why Request a Quote?</div>
+          <h2 class="headline" style="margin-top:12px;font-size:1.8rem">The Whitley Advantage</h2>
+          <p class="sub" style="margin-top:12px;font-size:14px">When you request a quote through Whitley Insurance Solutions, you get access to competitive rates from 25+ top-rated carriers — compared for you by a licensed professional who has your best interest at heart.</p>
+          <div class="quote-trust-list">
+            <div class="qt-item"><div class="qt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="qt-title">Fast Response Time</div><div class="qt-txt">Licensed agents typically respond within 24 hours — often the same day. No waiting weeks for a callback.</div></div></div>
+            <div class="qt-item"><div class="qt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="qt-title">No Obligation, Ever</div><div class="qt-txt">Getting a quote is completely free and carries zero obligation. Review your options at your own pace.</div></div></div>
+            <div class="qt-item"><div class="qt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><div><div class="qt-title">Competitive Rates</div><div class="qt-txt">We compare 25+ carriers. On average, clients save $300–$600 per year when switching with us.</div></div></div>
+            <div class="qt-item"><div class="qt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><div><div class="qt-title">Personalized Service</div><div class="qt-txt">You'll speak with a real, licensed agent — not a call center. We take time to understand your needs.</div></div></div>
+          </div>
+        </div>
+        <div class="quote-form-big anim">
+          <h2 style="font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--navy);margin-bottom:6px">Request My Free Quote</h2>
+          <p style="font-size:14px;color:var(--muted);margin-bottom:28px">All fields marked * are required. We'll never share your information.</p>
+          <form onsubmit="handleForm(event,'Quote Request Sent!','A licensed agent will contact you within 24 hours.')">
+            <div class="frow">
+              <div class="fg"><label>First Name *</label><input type="text" placeholder="Jane" required></div>
+              <div class="fg"><label>Last Name *</label><input type="text" placeholder="Smith" required></div>
+            </div>
+            <div class="fg"><label>Email Address *</label><input type="email" placeholder="jane@example.com" required></div>
+            <div class="fg"><label>Phone Number *</label><input type="tel" placeholder="(555) 123-4567" required></div>
+            <div class="fg"><label>Insurance Type *</label>
+              <select required>
+                <option value="">Select a type...</option>
+                <option>Medicare Health Plans</option>
+                <option>Group Health Benefits</option>
+                <option>Life Insurance</option>
+                <option>Long Term Care</option>
+                <option>Disability Insurance</option>
+                <option>Dental Plans</option>
+                <option>Multiple Types / Not Sure</option>
+              </select>
+            </div>
+            <div class="fg"><label>Are You Currently Insured?</label>
+              <select>
+                <option value="">Select an option...</option>
+                <option>Yes — looking to compare or switch</option>
+                <option>Yes — looking to add coverage</option>
+                <option>No — first time buying insurance</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <div class="fg"><label>Message / Notes</label><textarea placeholder="Tell us about your coverage needs, current situation, or any questions you have..."></textarea></div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              Get My Free Quote
+            </button>
+            <p class="form-note" style="margin-top:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>No obligation. A licensed agent will contact you shortly.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================================================
+     CONTACT PAGE
+================================================ -->
+<div class="page" id="pg-contact">
+  <div class="pg-hero">
+    <div class="pg-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07"/></svg>Contact Us</div>
+    <h1>Speak With a Licensed Advisor</h1>
+    <p>Have questions? We'd love to hear from you. Reach out by phone, email, or the form below and we'll respond promptly.</p>
+    <div class="breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span>Contact</span></div>
+  </div>
+
+  <section class="contact-pg">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="anim">
+          <div class="label">Get In Touch</div>
+          <h2 class="headline" style="margin-top:12px;font-size:2rem">We're Here to Help</h2>
+          <p style="font-size:15px;color:var(--muted);margin:12px 0 28px;line-height:1.78">Whether you have a quick question or are ready to start comparing quotes, our team is available to assist you. We're committed to responding quickly and thoroughly.</p>
+          <div class="contact-info-card">
+            <div class="ci-block">
+              <div class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.4 19.79 19.79 0 01.02 2.81a2 2 0 012-2.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.92a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+              <div><div class="ci-label">Phone</div><div class="ci-val">(555) 867-5309</div><div class="ci-sub">Mon–Fri 9am–6pm · Sat 10am–3pm</div></div>
+            </div>
+            <div class="ci-block">
+              <div class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div><div class="ci-label">Email</div><div class="ci-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b0d9ded6dff0c7d8d9c4dcd5c9d9dec3c5c2d1ded3d59ed3dfdd">[email&#160;protected]</a></div><div class="ci-sub">We respond within 1 business day</div></div>
+            </div>
+            <div class="ci-block">
+              <div class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><div class="ci-label">Office</div><div class="ci-val">123 Main Street, Suite 100</div><div class="ci-sub">Your City, State 12345</div></div>
+            </div>
+            <div class="map-box" onclick="alert('Google Maps would open here')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              View on Google Maps
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card anim">
+          <div class="label">Send a Message</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--navy);margin:10px 0 6px">How Can We Help You?</h3>
+          <p style="font-size:14px;color:var(--muted);margin-bottom:24px">Fill out the form below and we'll get back to you as soon as possible.</p>
+          <form onsubmit="handleForm(event,'Message Sent!','We\'ll get back to you within 1 business day.')">
+            <div class="frow">
+              <div class="fg"><label>First Name</label><input type="text" placeholder="Jane" required></div>
+              <div class="fg"><label>Last Name</label><input type="text" placeholder="Smith" required></div>
+            </div>
+            <div class="fg"><label>Email Address</label><input type="email" placeholder="jane@example.com" required></div>
+            <div class="fg"><label>Phone Number</label><input type="tel" placeholder="(555) 123-4567"></div>
+            <div class="fg"><label>How Can We Help?</label>
+              <select>
+                <option value="">Select a topic...</option>
+                <option>Request a Quote</option>
+                <option>Medicare Health Plan Questions</option>
+                <option>Group Health Benefits</option>
+                <option>Life Insurance Questions</option>
+                <option>Long Term Care Questions</option>
+                <option>Disability Insurance Questions</option>
+                <option>Dental Plan Questions</option>
+                <option>Existing Policy Question</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="fg"><label>Message</label><textarea placeholder="How can we help you today? Tell us about your insurance needs or questions..." style="min-height:120px"></textarea></div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>Prefer to Talk? Give Us a Call.</h2>
+        <p>Our licensed advisors are ready to help. Call us during business hours for immediate assistance.</p>
+        <div class="cta-btns">
+          <button class="btn btn-gold btn-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07"/></svg>(555) 867-5309</button>
+          <button class="btn btn-outline-white btn-lg" onclick="go('quote')">Request Online Quote</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================================================
+     MEDICARE PAGE
+================================================ -->
+<div class="page" id="pg-medicare">
+  <div class="svc-page-hero">
+    <div class="svc-page-hero-bg" style="background:linear-gradient(135deg,#0c3654,#1565c0,#0d6e8a)"></div>
+    <div class="svc-page-hero-overlay"></div>
+    <div class="svc-page-hero-content">
+      <div class="svc-page-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> Medicare Health Plans</div>
+      <h1>Medicare Made Simple.<br>Coverage You Can Count On.</h1>
+      <p>Turning 65 or helping a loved one enroll? Lisa Whitley guides you through every Medicare option — no confusing jargon, no pressure, just the right plan for your health and budget.</p>
+      <div class="svc-page-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get a Free Medicare Quote</button>
+        <button class="btn btn-outline-white" onclick="go('contact')">Ask Lisa a Question</button>
+      </div>
+      <div class="svc-breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><a href="#" onclick="go('services');return false">Services</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span style="color:rgba(255,255,255,.9)">Medicare Health Plans</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="svc-pg-intro">
+        <div class="svc-pg-img">
+          <div class="svc-pg-img-placeholder" style="background:linear-gradient(135deg,#1565c0,#0d9488)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            <span>Medicare Health Plans</span>
+          </div>
+        </div>
+        <div class="svc-pg-content">
+          <div class="label">Understanding Medicare</div>
+          <h2>Your Medicare Expert in San Diego County</h2>
+          <p>Medicare can feel overwhelming — with Part A, B, C, and D, dozens of plan options, and strict enrollment windows, most people don't know where to start. That's exactly why Lisa Whitley built her practice around simplifying the process.</p>
+          <p>As an independent broker, Lisa compares plans from multiple top-rated carriers to find the one that fits your doctors, prescriptions, and budget — not just the plan that pays the highest commission.</p>
+          <p>Whether you're turning 65, retiring early, or re-evaluating your current coverage during Annual Enrollment, Lisa will walk you through every option and make sure you're fully covered — without overpaying.</p>
+          <ul class="svc-bens" style="margin-top:20px">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Compare plans from multiple top-rated carriers</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Guidance on enrollment periods and deadlines</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Annual plan reviews to ensure continued value</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>No cost to you — Lisa is paid by the carrier</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="coverage-grid">
+        <div class="cov-card anim">
+          <div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          <div class="cov-title">Medicare Advantage (Part C)</div>
+          <p class="cov-txt">All-in-one plans that bundle Parts A, B, and often D. Many include extras like dental, vision, and hearing. Often $0 premium options available.</p>
+        </div>
+        <div class="cov-card anim">
+          <div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="cov-title">Medicare Supplement (Medigap)</div>
+          <p class="cov-txt">Works alongside Original Medicare to fill "gaps" like copays and deductibles. Choose your own doctors with no network restrictions.</p>
+        </div>
+        <div class="cov-card anim">
+          <div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg></div>
+          <div class="cov-title">Part D — Prescription Drug Plans</div>
+          <p class="cov-txt">Standalone drug coverage to pair with Original Medicare or a Medigap plan. Lisa compares formularies to make sure your medications are covered.</p>
+        </div>
+        <div class="cov-card anim">
+          <div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="cov-title">Annual Enrollment Review</div>
+          <p class="cov-txt">Plans change every year. Lisa reviews your coverage every Annual Enrollment Period (Oct 15–Dec 7) to make sure you're still in the best plan available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc-alt-bg">
+    <div class="container">
+      <div class="sh c">
+        <div class="label center">How It Works</div>
+        <h2 class="headline" style="margin-top:12px">Simple 4-Step Medicare Process</h2>
+      </div>
+      <div class="process-steps">
+        <div class="p-step anim"><div class="p-step-num">01</div><div class="p-step-title">Free Consultation</div><p class="p-step-txt">We discuss your health needs, preferred doctors, medications, and budget with zero pressure.</p></div>
+        <div class="p-step anim"><div class="p-step-num">02</div><div class="p-step-title">Plan Comparison</div><p class="p-step-txt">Lisa compares qualifying plans from multiple carriers side-by-side — clearly and honestly.</p></div>
+        <div class="p-step anim"><div class="p-step-num">03</div><div class="p-step-title">Easy Enrollment</div><p class="p-step-txt">We handle the paperwork and walk you through enrollment so nothing gets missed.</p></div>
+        <div class="p-step anim"><div class="p-step-num">04</div><div class="p-step-title">Ongoing Support</div><p class="p-step-txt">Lisa stays your dedicated advisor — available for questions, claims, and annual reviews.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sh c">
+        <div class="label center">Common Questions</div>
+        <h2 class="headline" style="margin-top:12px">Medicare FAQs</h2>
+        <p class="sub center" style="margin-top:12px">Answers to the questions Lisa hears most often.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">When should I enroll in Medicare? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a">Your Initial Enrollment Period (IEP) starts 3 months before your 65th birthday month and ends 3 months after. Missing this window can result in permanent late enrollment penalties, so it's important to plan ahead.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What's the difference between Medicare Advantage and Medigap? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a">Medicare Advantage (Part C) replaces Original Medicare with a bundled plan from a private insurer — often including drug and dental coverage, sometimes at $0 premium. Medigap supplements Original Medicare by paying costs Medicare doesn't cover, and lets you see any provider that accepts Medicare. Lisa will help you choose the right approach for your situation.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Does it cost anything to work with Lisa? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a">No — Lisa's services are completely free to you. She is compensated directly by the insurance carrier when you enroll in a plan. Your premiums are the same whether you use a broker or enroll on your own.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Can I switch plans if my needs change? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a">Yes — during the Annual Enrollment Period (Oct 15–Dec 7 each year), you can switch Medicare Advantage or Part D plans. There are also Special Enrollment Periods for certain life events. Lisa reviews your coverage every year to make sure you're still in the best plan.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container"><div class="cta-inner">
+      <h2>Ready to Simplify Your Medicare?</h2>
+      <p>Get a free, no-obligation consultation with Lisa. She'll compare your options and help you enroll with confidence.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get My Free Medicare Quote</button>
+        <button class="btn btn-outline-white btn-lg" onclick="go('contact')">Call Lisa Today</button>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================================================
+     GROUP HEALTH PAGE
+================================================ -->
+<div class="page" id="pg-grouphealth">
+  <div class="svc-page-hero">
+    <div class="svc-page-hero-bg" style="background:linear-gradient(135deg,#064e3b,#065f46,#0d9488)"></div>
+    <div class="svc-page-hero-overlay"></div>
+    <div class="svc-page-hero-content">
+      <div class="svc-page-badge">Group Health Benefits</div>
+      <h1>Better Benefits.<br>Happier Teams.</h1>
+      <p>From small businesses to growing companies, Lisa designs group health benefit packages that attract top talent, reduce turnover, and keep your employees protected — at a price that fits your budget.</p>
+      <div class="svc-page-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get a Group Health Quote</button>
+        <button class="btn btn-outline-white" onclick="go('contact')">Talk to Lisa</button>
+      </div>
+      <div class="svc-breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><a href="#" onclick="go('services');return false">Services</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span style="color:rgba(255,255,255,.9)">Group Health Benefits</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="svc-pg-intro">
+        <div class="svc-pg-img">
+          <div class="svc-pg-img-placeholder" style="background:linear-gradient(135deg,#065f46,#0f766e)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+            <span>Group Health Benefits</span>
+          </div>
+        </div>
+        <div class="svc-pg-content">
+          <div class="label">For Employers & Business Owners</div>
+          <h2>Benefits That Work for Your Business and Your Team</h2>
+          <p>Offering competitive health benefits is one of the most powerful tools a business has for attracting and keeping great employees. But navigating group insurance options can be complex and time-consuming — that's where Lisa comes in.</p>
+          <p>As an independent broker, Lisa shops plans from multiple carriers and builds a benefits strategy tailored to your company size, budget, and workforce needs. She handles the comparison, enrollment, and ongoing administration so you can focus on running your business.</p>
+          <ul class="svc-bens" style="margin-top:20px">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Medical, dental, and vision bundle options</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>ACA-compliant plans for businesses of all sizes</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Open enrollment support and employee education</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ongoing HR and compliance assistance</li>
+          </ul>
+        </div>
+      </div>
+      <div class="coverage-grid">
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="cov-title">Group Medical Plans</div><p class="cov-txt">HMO, PPO, EPO, and HDHP options compared across top carriers to find the best fit for your team's healthcare needs and budget.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M8 8s0 4 4 4 4-4 4-4"/></svg></div><div class="cov-title">Dental & Vision</div><p class="cov-txt">Bundle dental and vision coverage to build a comprehensive benefits package that employees actually value and use.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><div class="cov-title">Self-Funded & Level-Funded</div><p class="cov-txt">Alternative funding arrangements that can save larger employers significant money while maintaining excellent benefits for employees.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="cov-title">Voluntary Benefits</div><p class="cov-txt">Supplement your core benefits with life, disability, accident, and critical illness options — often at no cost to the employer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container"><div class="cta-inner">
+      <h2>Build a Benefits Package Your Team Will Love</h2>
+      <p>Free consultation for employers. Lisa will analyze your options and present a customized benefits strategy within 24 hours.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get a Group Health Quote</button>
+        <button class="btn btn-outline-white btn-lg" onclick="go('contact')">Schedule a Consultation</button>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================================================
+     LIFE INSURANCE PAGE
+================================================ -->
+<div class="page" id="pg-life">
+  <div class="svc-page-hero">
+    <div class="svc-page-hero-bg" style="background:linear-gradient(135deg,#7f1d1d,#b91c1c,#be185d)"></div>
+    <div class="svc-page-hero-overlay"></div>
+    <div class="svc-page-hero-content">
+      <div class="svc-page-badge">Life Insurance</div>
+      <h1>Protect the People<br>You Love Most.</h1>
+      <p>Life insurance is one of the most important financial decisions you'll ever make. Lisa Whitley helps individuals and families find affordable coverage that ensures your loved ones are protected no matter what happens.</p>
+      <div class="svc-page-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get a Life Insurance Quote</button>
+        <button class="btn btn-outline-white" onclick="go('contact')">Speak With Lisa</button>
+      </div>
+      <div class="svc-breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><a href="#" onclick="go('services');return false">Services</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span style="color:rgba(255,255,255,.9)">Life Insurance</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="svc-pg-intro">
+        <div class="svc-pg-img">
+          <div class="svc-pg-img-placeholder" style="background:linear-gradient(135deg,#881337,#9d174d)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            <span>Life Insurance</span>
+          </div>
+        </div>
+        <div class="svc-pg-content">
+          <div class="label">Life Insurance</div>
+          <h2>The Right Coverage at Every Stage of Life</h2>
+          <p>Life insurance isn't just for the elderly or the wealthy — it's for anyone who has people depending on them. Whether you're a young parent, a business owner, or planning for retirement, there's a life insurance solution that fits your situation and budget.</p>
+          <p>Lisa works with multiple top-rated carriers to compare options and find you the best rate. She takes the time to understand your goals — whether that's replacing lost income, paying off a mortgage, covering final expenses, or building cash value — and recommends coverage that truly fits.</p>
+          <ul class="svc-bens" style="margin-top:20px">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Coverage for all ages and health profiles</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Compare rates from multiple A-rated carriers</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>No-exam options available for qualifying applicants</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Business life insurance (key person, buy-sell) available</li>
+          </ul>
+        </div>
+      </div>
+      <div class="coverage-grid">
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="cov-title">Term Life Insurance</div><p class="cov-txt">Affordable coverage for a set period (10, 20, or 30 years). Ideal for income replacement, mortgage protection, or family coverage during key earning years.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="cov-title">Whole Life Insurance</div><p class="cov-txt">Permanent coverage that never expires. Builds guaranteed cash value over time and provides a death benefit your family can count on for life.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><div class="cov-title">Universal Life Insurance</div><p class="cov-txt">Flexible permanent coverage with adjustable premiums and death benefits. Includes a cash value component that grows based on current interest rates.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><div class="cov-title">Final Expense Insurance</div><p class="cov-txt">Smaller whole life policies designed to cover funeral costs, medical bills, and end-of-life expenses. No medical exam required. Guaranteed acceptance options available.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc-alt-bg">
+    <div class="container">
+      <div class="sh c"><div class="label center">FAQs</div><h2 class="headline" style="margin-top:12px">Life Insurance Questions Answered</h2></div>
+      <div class="faq-list">
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How much life insurance do I need? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a">A common rule of thumb is 10–12x your annual income, but the right amount depends on your debts, dependents, income, and goals. Lisa will walk you through a needs analysis to determine the right coverage for your specific situation.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is life insurance expensive? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a">Term life insurance is often more affordable than people expect. A healthy 35-year-old can get $500,000 in coverage for around $25–$35/month. Rates depend on age, health, and the type of policy. Lisa compares multiple carriers to find you the best rate.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Do I need a medical exam to get life insurance? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="faq-a">Not necessarily. Many carriers offer simplified-issue (no exam, health questions only) or guaranteed-issue (no exam, no questions) policies. These typically have higher premiums or lower coverage limits, but they're a great option for those who don't qualify for traditional underwriting.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container"><div class="cta-inner">
+      <h2>Give Your Family the Protection They Deserve</h2>
+      <p>Get a free, personalized life insurance quote today. No pressure, no obligation — just honest guidance from Lisa.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get My Life Insurance Quote</button>
+        <button class="btn btn-outline-white btn-lg" onclick="go('contact')">Speak With Lisa</button>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================================================
+     LONG TERM CARE PAGE
+================================================ -->
+<div class="page" id="pg-ltc">
+  <div class="svc-page-hero">
+    <div class="svc-page-hero-bg" style="background:linear-gradient(135deg,#064e3b,#065f46,#166534)"></div>
+    <div class="svc-page-hero-overlay"></div>
+    <div class="svc-page-hero-content">
+      <div class="svc-page-badge">Long Term Care Insurance</div>
+      <h1>Plan for the Future.<br>Protect What You've Built.</h1>
+      <p>The cost of long-term care can devastate even a well-funded retirement plan. Lisa Whitley helps you explore options that protect your savings, your independence, and your family — before you need them.</p>
+      <div class="svc-page-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get a Long Term Care Quote</button>
+        <button class="btn btn-outline-white" onclick="go('contact')">Ask Lisa a Question</button>
+      </div>
+      <div class="svc-breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><a href="#" onclick="go('services');return false">Services</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span style="color:rgba(255,255,255,.9)">Long Term Care</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="svc-pg-intro">
+        <div class="svc-pg-img">
+          <div class="svc-pg-img-placeholder" style="background:linear-gradient(135deg,#065f46,#047857)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Long Term Care</span>
+          </div>
+        </div>
+        <div class="svc-pg-content">
+          <div class="label">Long Term Care Planning</div>
+          <h2>Why Long Term Care Planning Matters Now</h2>
+          <p>The U.S. Department of Health and Human Services estimates that nearly 70% of people turning 65 will need some form of long-term care in their lifetime. The average cost of a private nursing home room exceeds $100,000 per year — and Medicare covers very little of it.</p>
+          <p>Long term care insurance protects the retirement savings you've worked your entire life to build. It ensures you can receive care in the setting you choose — whether at home, in an assisted living community, or a skilled nursing facility — without depleting your assets or burdening your family.</p>
+          <ul class="svc-bens" style="margin-top:20px">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Protect retirement savings from catastrophic care costs</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Maintain independence and quality of care</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Relieve the financial and emotional burden on family</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Premiums are more affordable when purchased earlier</li>
+          </ul>
+        </div>
+      </div>
+      <div class="coverage-grid">
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div><div class="cov-title">In-Home Care</div><p class="cov-txt">Coverage for professional caregivers who assist with daily activities in the comfort of your own home — often the most preferred and cost-effective option.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div><div class="cov-title">Assisted Living</div><p class="cov-txt">Coverage for residential care communities offering personal assistance, meals, social activities, and limited nursing care in a home-like setting.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="cov-title">Nursing Facility Care</div><p class="cov-txt">Coverage for skilled nursing facilities providing round-the-clock medical care for those with serious health conditions or complex rehabilitation needs.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><div class="cov-title">Hybrid LTC + Life Policies</div><p class="cov-txt">Combines long term care benefits with a life insurance death benefit. If you never use the LTC benefit, your heirs receive the life insurance payout.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container"><div class="cta-inner">
+      <h2>Don't Wait — The Best Time to Plan Is Now</h2>
+      <p>Premiums increase with age and declining health. Get a free quote today and lock in your coverage while rates are lowest.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get My Long Term Care Quote</button>
+        <button class="btn btn-outline-white btn-lg" onclick="go('contact')">Speak With Lisa</button>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================================================
+     DISABILITY PAGE
+================================================ -->
+<div class="page" id="pg-disability">
+  <div class="svc-page-hero">
+    <div class="svc-page-hero-bg" style="background:linear-gradient(135deg,#1e1b4b,#3730a3,#4338ca)"></div>
+    <div class="svc-page-hero-overlay"></div>
+    <div class="svc-page-hero-content">
+      <div class="svc-page-badge">Disability Insurance</div>
+      <h1>If You Can't Work,<br>Your Bills Still Will.</h1>
+      <p>Your income is your most valuable asset. Disability insurance ensures that an unexpected illness or injury doesn't derail your financial future — keeping your family stable while you focus on recovering.</p>
+      <div class="svc-page-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get a Disability Quote</button>
+        <button class="btn btn-outline-white" onclick="go('contact')">Talk to Lisa</button>
+      </div>
+      <div class="svc-breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><a href="#" onclick="go('services');return false">Services</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span style="color:rgba(255,255,255,.9)">Disability Insurance</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="svc-pg-intro">
+        <div class="svc-pg-img">
+          <div class="svc-pg-img-placeholder" style="background:linear-gradient(135deg,#3730a3,#4f46e5)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>Disability Insurance</span>
+          </div>
+        </div>
+        <div class="svc-pg-content">
+          <div class="label">Income Protection</div>
+          <h2>The Coverage Most People Overlook</h2>
+          <p>Studies show that 1 in 4 workers will experience a disability that prevents them from working for 90 days or more before they retire. Yet most people spend more time insuring their car than their income.</p>
+          <p>Disability insurance replaces a portion of your income — typically 60–70% — when illness or injury keeps you from working. Whether short-term or long-term, it's the financial safety net that keeps your mortgage paid, your bills covered, and your family secure while you recover.</p>
+          <ul class="svc-bens" style="margin-top:20px">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Individual and group disability policies available</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Short-term and long-term coverage options</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Own-occupation policies for professionals</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Business overhead expense coverage available</li>
+          </ul>
+        </div>
+      </div>
+      <div class="coverage-grid">
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="cov-title">Short-Term Disability</div><p class="cov-txt">Covers a portion of your income for 3–6 months following a qualifying illness or injury. Ideal for bridging the gap while you recover or while a long-term policy kicks in.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="cov-title">Long-Term Disability</div><p class="cov-txt">Provides income replacement for extended periods — sometimes all the way to retirement age. The most important income protection for working adults.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div><div class="cov-title">Own-Occupation Policies</div><p class="cov-txt">Pays benefits if you're unable to perform your specific occupation — even if you can work in another field. Critical for doctors, attorneys, and other skilled professionals.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="cov-title">Group Disability Benefits</div><p class="cov-txt">Employer-sponsored disability plans offered as part of a group benefits package — often at significant savings compared to individual policies.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container"><div class="cta-inner">
+      <h2>Protect Your Paycheck Before You Need To</h2>
+      <p>A free disability insurance review takes less than 15 minutes. Let Lisa find the right coverage so you're never caught without income.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get My Disability Quote</button>
+        <button class="btn btn-outline-white btn-lg" onclick="go('contact')">Talk to Lisa</button>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================================================
+     DENTAL PAGE
+================================================ -->
+<div class="page" id="pg-dental">
+  <div class="svc-page-hero">
+    <div class="svc-page-hero-bg" style="background:linear-gradient(135deg,#4a1d96,#6d28d9,#7c3aed)"></div>
+    <div class="svc-page-hero-overlay"></div>
+    <div class="svc-page-hero-content">
+      <div class="svc-page-badge">Dental Plans</div>
+      <h1>Smile Confidently.<br>Coverage That Fits.</h1>
+      <p>From routine cleanings to major dental work, having the right dental plan means you never have to choose between your health and your budget. Lisa finds individual and group dental options that work for you.</p>
+      <div class="svc-page-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get a Dental Plan Quote</button>
+        <button class="btn btn-outline-white" onclick="go('contact')">Ask Lisa a Question</button>
+      </div>
+      <div class="svc-breadcrumb"><a href="#" onclick="go('home');return false">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><a href="#" onclick="go('services');return false">Services</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span style="color:rgba(255,255,255,.9)">Dental Plans</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="svc-pg-intro">
+        <div class="svc-pg-img">
+          <div class="svc-pg-img-placeholder" style="background:linear-gradient(135deg,#5b21b6,#6d28d9)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M8 8s0 4 4 4 4-4 4-4"/><path d="M6 20v-2a6 6 0 0112 0v2"/></svg>
+            <span>Dental Plans</span>
+          </div>
+        </div>
+        <div class="svc-pg-content">
+          <div class="label">Individual & Group Dental</div>
+          <h2>Dental Health Is Overall Health</h2>
+          <p>Research consistently links oral health to overall well-being — including heart disease, diabetes, and other serious conditions. Yet millions of Americans skip dental care every year because of cost. The right dental plan changes that.</p>
+          <p>Lisa helps individuals, families, and businesses find dental plans that cover the care they need at premiums that fit their budget. From standalone individual plans to bundled dental + vision benefits for employees, she compares options across multiple carriers to find the best value.</p>
+          <ul class="svc-bens" style="margin-top:20px">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Individual, family, and group dental plans</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Preventive, basic, and major dental coverage</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Bundled dental + vision options available</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>No waiting period plans available for select services</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="coverage-grid">
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="cov-title">Preventive Care</div><p class="cov-txt">Most plans cover routine exams, cleanings, and X-rays at 100% — helping you stay healthy and catch problems early before they become costly.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="cov-title">Basic Restorative</div><p class="cov-txt">Coverage for fillings, simple extractions, and root canals — the most common dental procedures that can catch people off guard without insurance.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M8 8s0 4 4 4 4-4 4-4"/></svg></div><div class="cov-title">Major Services</div><p class="cov-txt">Coverage for crowns, bridges, dentures, and oral surgery. Major dental work can cost thousands without coverage — a good plan makes it manageable.</p></div>
+        <div class="cov-card anim"><div class="cov-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="cov-title">Dental + Vision Bundles</div><p class="cov-txt">Combine dental and vision coverage for a more comprehensive benefits package. Especially popular as a group employee benefit for small businesses.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container"><div class="cta-inner">
+      <h2>Get a Dental Plan That Fits Your Life</h2>
+      <p>Lisa will compare options and help you find a plan that covers your dentist and your budget. Free quote, no commitment.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold btn-lg" onclick="go('quote')">Get My Dental Plan Quote</button>
+        <button class="btn btn-outline-white btn-lg" onclick="go('contact')">Ask Lisa a Question</button>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================================================
+     FOOTER
+================================================ -->
+<footer>
+  <div class="foot-inner container">
+    <div class="foot-brand">
+      <div class="foot-logo">
+        <div class="foot-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div class="foot-logo-name">Whitley Insurance Solutions<small>Independent Insurance Brokerage</small></div>
+      </div>
+      <p>Helping individuals and businesses find the right coverage with expert guidance and personalized service. Specializing in Medicare, Life, Group Health, Long Term Care, Disability, and Dental — since 2017.</p>
+      <div class="foot-social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#" aria-label="Twitter/X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+      <div class="lic-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Licensed Independent Insurance Agent</div>
+    </div>
+    <div>
+      <div class="foot-col-title">Quick Links</div>
+      <ul class="foot-links">
+        <li><a href="#" onclick="go('home');return false">Home</a></li>
+        <li><a href="#" onclick="go('about');return false">About Us</a></li>
+        <li><a href="#" onclick="go('services');return false">Our Services</a></li>
+        <li><a href="#" onclick="go('quote');return false">Request a Quote</a></li>
+        <li><a href="#" onclick="go('contact');return false">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-col-title">Insurance Services</div>
+      <ul class="foot-links">
+        <li><a href="#" onclick="go('medicare');return false">Medicare Health Plans</a></li>
+        <li><a href="#" onclick="go('grouphealth');return false">Group Health Benefits</a></li>
+        <li><a href="#" onclick="go('life');return false">Life Insurance</a></li>
+        <li><a href="#" onclick="go('ltc');return false">Long Term Care</a></li>
+        <li><a href="#" onclick="go('disability');return false">Disability Insurance</a></li>
+        <li><a href="#" onclick="go('dental');return false">Dental Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-col-title">Contact Us</div>
+      <div class="foot-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.4 19.79 19.79 0 01.02 2.81a2 2 0 012-2.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.92a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>(555) 867-5309</div>
+      <div class="foot-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b7ded9d1d8f7c0dfdec3dbd2ceded9c4c2c5d6d9d4d299d4d8da">[email&#160;protected]</a></div>
+      <div class="foot-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>123 Main Street, Suite 100<br>Your City, State 12345</div>
+      <div class="foot-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Mon–Fri: 9am–6pm<br>Saturday: 10am–3pm</div>
+    </div>
+  </div>
+  <div class="foot-bottom container">
+    <div>© 2024 Whitley Insurance Solutions. All rights reserved. Licensed Independent Insurance Agent.</div>
+    <div class="foot-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Disclosures</a>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// ========== NAVIGATION ==========
+const ALL_PAGES = ['home','about','services','medicare','grouphealth','life','ltc','disability','dental','quote','contact'];
+function go(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('pg-' + page).classList.add('active');
+  const svcPages = ['medicare','grouphealth','life','ltc','disability','dental','services'];
+  document.querySelectorAll('[data-p]').forEach(a => {
+    const match = a.dataset.p === page || (a.dataset.p === 'services' && svcPages.includes(page));
+    a.classList.toggle('act', match);
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+  initAnims();
+}
+
+// ========== FAQ TOGGLE ==========
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+// ========== NAVBAR SCROLL ==========
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('solid', window.scrollY > 50);
+}, {passive:true});
+
+// ========== MOBILE MENU ==========
+function toggleMenu() {
+  const m = document.getElementById('mNav');
+  m.classList.toggle('open');
+  document.body.style.overflow = m.classList.contains('open') ? 'hidden' : '';
+}
+
+// ========== FORM HANDLER ==========
+function handleForm(e, title, msg) {
+  e.preventDefault();
+  const t = document.getElementById('toast');
+  document.getElementById('toastTitle').textContent = title;
+  document.getElementById('toastMsg').textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 4500);
+  e.target.reset();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ========== SCROLL ANIMATIONS ==========
+co
